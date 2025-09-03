@@ -1,0 +1,7 @@
+iostream = input - output stream .
+
+using namespace std; → taake humein std::cout likhne ki zaroorat na pade, seedha cout likh saken.
+
+int main() {}
+
+Program execution hamesha main() function se start hoti hai.
