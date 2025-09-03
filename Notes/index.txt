@@ -1,0 +1,12 @@
+
+
+compile & run :
+
+g++ main.cpp -o main
+./main
+
+----------------------------------------------------------------
+
+g++ compiler se tumhara code compile hoga.
+-o main output file ka naam hai (tum chaaho to kuch aur naam de sakte ho).
+./main se program run hoga.
